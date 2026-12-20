@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Syne:wght@400..800&display=swap');
+@import "tailwindcss";
+
+@layer base{
+	body{
+		background-color: #121212;
+		color:#fff;
+	}
+}
+
+@theme{
+  --color-slate-surface: #1E293B;
+  --color-surface-container-low:#1A1B21;
+  --color-muted-border:#2E3036;
+  --color-brand-amber: #F59E0B;
+  --font-sans:"Syne", sans-serif;
+}
