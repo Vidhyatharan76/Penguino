@@ -28,7 +28,7 @@ export default function Navbar(){
 				
 			</div>
 		</button>
-		  <div className = {`bg-surface-container-low/60 backdrop-blur-xl absolute top-[calc(100%+30px)] w-full h-auto p-5 rounded-3xl border-1 left-0 border-muted-border transition-all duration-400 ease-in-out md:visible md:static md:w-auto md:border-0 md:bg-transparent md:p-0 md:opacity-100 md:translate-y-0 ${isOpen ? `visible opacity-100 translate-y-0 `: `invisible  opacity-0 -translate-y-2`}`}>
+		  <div className = {`bg-surface-container-low backdrop-blur-xl absolute top-[calc(100%+30px)] w-full h-auto p-5 rounded-3xl border-1 left-0 border-muted-border transition-all duration-400 ease-in-out md:visible md:static md:w-auto md:border-0 md:bg-transparent md:p-0 md:opacity-100 md:translate-y-0 ${isOpen ? `visible opacity-100 translate-y-0 `: `invisible  opacity-0 -translate-y-2`}`}>
             <ul className ={`text-center list-none gap-3 flex flex-col md:flex-row`}>
             	<li>
             	<a href="#" className="text-gray-400 hover:text-white transition-colors duration-200"> Home </a>

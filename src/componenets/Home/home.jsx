@@ -2,7 +2,7 @@ import can from "../../assets/can.png";
 export default function Home(){
 	return(
 		<>
-		<section className ="h-dvh mt-[6.5rem]">
+		<section className ="h-dvh mt-[8rem]">
 		<div className="relative h-dvh flex flex-col gap-8 px-10 py-5 overflow-hidden">
 			<h1 className ="font-sans text-center text-3xl font-extrabold text-title md:text-5xl">CRAFTED IN THE COLD.</h1>
 			<p className ="text-center text-sm text-muted font-text">Small-batch botanical sodas pressed at 2°C and carbonated at 4.2 bar. Real winter citrus, volcanic mineral water, zero syrups.</p>
