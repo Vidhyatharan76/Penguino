@@ -8,7 +8,7 @@ export default function Navbar(){
 
 	return (
 		<>
-		<nav className ="relative z-10 bg-surface-container-low/60 fixed top-7 left-1/2 w-[95%] -translate-x-1/2 rounded-full h-16 px-7 flex items-center border-b-1 border-muted-border justify-between backdrop-blur-md">
+		<nav className ="z-10 bg-surface-container-low/60 fixed top-7 left-1/2 w-[95%] -translate-x-1/2 rounded-full h-16 px-7 flex items-center border-b-1 border-muted-border justify-between backdrop-blur-md">
 		   <div className ="flex items-center gap-1">
 		   <div className="flex align-centre">
 		   	  <FontAwesomeIcon icon={faLinux} className="text-brand text-xl" />
