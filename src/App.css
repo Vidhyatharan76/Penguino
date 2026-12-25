@@ -1,4 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Syne:wght@400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 @import "tailwindcss";
 
 @layer base{
@@ -9,9 +10,15 @@
 }
 
 @theme{
+	--color-accent: #ff4d2e;
   --color-slate-surface: #1E293B;
   --color-surface-container-low:#1A1B21;
   --color-muted-border:#2E3036;
   --color-brand-amber: #F59E0B;
   --font-sans:"Syne", sans-serif;
+  --font-text:"Montserrat", sans-serif;
+  --color-title: #f5e6c8;
+  --color-muted:#e2e2e9;
+  --color-btn: #282a2f;
+  --ease-custom: cubic-bezier(0.2, 0, 0, 1);
 }

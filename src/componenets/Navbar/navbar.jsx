@@ -17,19 +17,18 @@ export default function Navbar(){
 		   	Penguino
 		   </h1>
 		</div>
-		<button className ="flex flex-col gap-1.5 md:hidden ease-in-out" onClick = {() => setOpen(!isOpen)}aria-label="Toggle menu"
-        aria-expanded={isOpen}>
+		<button className ="flex flex-col gap-1.5 md:hidden ease-in-out" onClick = {() => setOpen(!isOpen)}>
 			<div className={`block bg-white h-0.5 w-4.5 rounded-full transition-transform duration-300 ${isOpen ? `rotate-45 translate-y-1` :``} `}>
 				
 			</div>
-			<div className={`block bg-white h-0.5 w-4.5 rounded-full transition-transform ${isOpen ? `hidden` :``}`}>
+			<div className={`block bg-accent h-0.5 w-4.5 rounded-full transition-transform ${isOpen ? `hidden` :``}`}>
 				
 			</div>
 			<div className={`block bg-white h-0.5 w-4.5 rounded-full transition-transform duration-300 ${isOpen ? `-rotate-45 -translate-y-1` :``}`}>
 				
 			</div>
 		</button>
-		  <div className = {`invisible bg-surface-container-low/60 backdrop-blur-md absolute top-[calc(100%+30px)] w-full h-auto p-5 rounded-3xl border-1 left-0 border-muted-border transition-all duration-400 ease-in-out md:visible md:static md:w-auto md:border-0 md:bg-transparent md:p-0 md:opacity-100 md:translate-y-0 ${isOpen ? `visible opacity-100 translate-y-0 `: `invisible  opacity-0 -translate-y-2`}`}>
+		  <div className = {`bg-surface-container-low/60 backdrop-blur-xl absolute top-[calc(100%+30px)] w-full h-auto p-5 rounded-3xl border-1 left-0 border-muted-border transition-all duration-400 ease-in-out md:visible md:static md:w-auto md:border-0 md:bg-transparent md:p-0 md:opacity-100 md:translate-y-0 ${isOpen ? `visible opacity-100 translate-y-0 `: `invisible  opacity-0 -translate-y-2`}`}>
             <ul className ={`text-center list-none gap-3 flex flex-col md:flex-row`}>
             	<li>
             	<a href="#" className="text-gray-400 hover:text-white transition-colors duration-200"> Home </a>
