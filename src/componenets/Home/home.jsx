@@ -3,7 +3,7 @@ import can from "../../assets/can.png";
 export default function Home(){
 	return(
 		<>
-		<section className ="h-dvh mt-[8rem]">
+		<section className ="min-h-dvh mt-[8rem]">
 		<div className="relative h-dvh flex flex-col gap-8 px-10 py-5 overflow-hidden">
 			<motion.h1 
 				initial={{ opacity:0, y:24 }}
@@ -39,7 +39,7 @@ export default function Home(){
 		      		initial={{ opacity: 0, y: 40, scale: 0.96 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               transition={{ duration: 0.75, delay: 0.2, ease: "easeOut" }}
-		      		className ="absolute w-100 left-1/2 -translate-x-1/2 top-43 drop-shadow-[0_0_28px_rgba(249,115,22,0.55)] pointer-events-none md:w-115 md:top-30"/>
+		      		className ="absolute w-100 left-1/2 -translate-x-1/2 top-44 drop-shadow-[0_0_28px_rgba(249,115,22,0.55)] pointer-events-none md:w-115 md:top-30"/>
 		</div>
 		</section>
 		</>

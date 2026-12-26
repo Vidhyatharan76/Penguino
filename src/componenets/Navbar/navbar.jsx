@@ -37,7 +37,7 @@ export default function Navbar(){
             	<a href="#" className="text-gray-400 hover:text-white transition-colors duration-200"> About </a>
             	</li>
         	<li>
-            	<a href="#" className="text-gray-400 hover:text-white transition-colors duration-200"> Milestones </a>
+            	<a href="#" className="text-gray-400 hover:text-white transition-colors duration-200"> nothin </a>
             	</li>
                    </ul>
          </div>
