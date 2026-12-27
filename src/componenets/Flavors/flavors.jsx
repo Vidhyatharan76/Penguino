@@ -27,7 +27,7 @@ const flavors = [
 
 export default function Flavors(){
 	return(
-		<section className ="flex flex-col gap-5 mt-10 pb-50 md:mt-20">
+		<section className ="flex flex-col gap-5 mt-5 pb-50 md:mt-20">
 		<motion.h1
       initial = {{ opacity:0,y:12 }}
       whileInView = {{ opacity:1,y:0 }} 
