@@ -52,18 +52,18 @@ const processSteps = [
 		<h1 className ="font-sans text-center font-extrabold text-xl md:text-4xl mt-20 uppercase">Cold-pressed.        
         <span className ="text-accent">Never cooked.</span></h1> 
        <p className ="font-text text-center">Most sodas drown fruit in refined sugar and heat-pasteurization. We went the opposite direction keeping everything cold, sharp, and unapologetically crisp.</p>
-         <div className ="flex flex-col gap-3 justify-around  border-t border-t-muted-border pt-8 px-8 md:flex-row">
-		<div className ="flex flex-col gap-2 border-l border-l-accent pl-5">
-			<h1 className ="font-extrabold text-3xl">2 C</h1>
-			<p className ="text-muted uppercase">pressing temp</p>
+         <div className ="flex flex-col gap-3 justify-around  border-t border-t-muted-border pt-8 px-8 md:flex-row items-center">
+		<div className ="flex flex-col gap-2 ">
+			<h1 className ="font-extrabold text-3xl text-center">2 C</h1>
+			<p className ="text-muted uppercase text-center md:text-left">pressing temp</p>
 		</div>
-		<div className ="flex flex-col gap-2 border-l border-l-accent pl-5">
-			<h1 className ="font-extrabold text-3xl">2 C</h1>
-			<p className ="text-muted uppercase">pressing temp</p>
+		<div className ="flex flex-col gap-2">
+			<h1 className ="font-extrabold text-3xl text-center">2 C</h1>
+			<p className ="text-muted uppercase text-center md:text-left">pressing temp</p>
 		</div>
-		<div className ="flex flex-col gap-2 border-l border-l-accent pl-5">
-			<h1 className ="font-extrabold text-3xl">2 C</h1>
-			<p className ="text-muted uppercase">pressing temp</p>
+		<div className ="flex flex-col gap-2">
+			<h1 className ="font-extrabold text-3xl text-center">2 C</h1>
+			<p className ="text-muted uppercase text-center md:text-left">pressing temp</p>
 		</div>
 
 	</div>
