@@ -1,7 +1,7 @@
 import './App.css'
-import Navbar from "./componenets/Navbar/navbar.jsx"
-import Home from "./componenets/Home/home.jsx"
-import Flavors from "./componenets/Flavors/flavors.jsx"
+import Navbar from "./components/Navbar/navbar.jsx"
+import Home from "./components/Home/home.jsx"
+import Flavors from "./components/Flavors/flavors.jsx"
 function App() {
   return (
     <>
