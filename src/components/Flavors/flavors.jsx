@@ -27,13 +27,14 @@ const flavors = [
 
 export default function Flavors(){
 	return(
-		<section className ="flex flex-col gap-5 pb-50 md:mt-20">
-		<motion.h1
+		<motion.section 
       initial = {{ opacity:0,y:12 }}
       whileInView = {{ opacity:1,y:0 }} 
       transition={{ duration: 0.45 }}
-      className ="text-center font-sans font-extrabold text-xl md:text-2xl">EXPLORE OUR COLD-PRESSED BOTANICAL SODAS
-    </motion.h1>
+      className ="flex flex-col gap-5 md:mt-20">
+		<h1
+       className ="text-center font-sans font-extrabold text-xl md:text-4xl">EXPLORE OUR COLD-PRESSED <br/> <span className ="text-accent">BOTANICAL SODAS</span>
+    </h1>
     <div className ="w-full max-w-6xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 px-10 mx-auto">
       {flavors.map((flavor,index) => {
         const Icon = flavor.icon;
@@ -51,6 +52,6 @@ export default function Flavors(){
           )  
 		})}
 		</div>
-		</section>
+		</motion.section>
 	)
 }

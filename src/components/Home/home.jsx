@@ -9,7 +9,7 @@ export default function Home(){
 				initial={{ opacity:0, y:24 }}
 				animate={{ opacity:1, y:0 }}
 				transition={{ duration:0.6,ease:"easeOut" }}
-				className ="font-sans text-center text-3xl font-extrabold text-title md:text-6xl">CRAFTED IN THE COLD.
+				className ="font-sans text-center text-3xl font-extrabold text-title md:text-6xl">CRAFTED IN THE <span className="text-accent">COLD</span>.
 			</motion.h1>
 			<motion.p 
         initial={{ opacity: 0, y: 18 }}
