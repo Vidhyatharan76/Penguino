@@ -31,11 +31,14 @@ export default function Flavors(){
       initial = {{ opacity:0,y:12 }}
       whileInView = {{ opacity:1,y:0 }} 
       transition={{ duration: 0.45 }}
-      className ="flex flex-col gap-5 md:mt-20">
+      viewport={{ once: true, amount: 0.3 }}
+      className ="flex flex-col gap-5 max-w-6xl mx-auto md:mt-20">
 		<h1
-       className ="text-2xl text-center font-sans font-extrabold md:text-4xl">EXPLORE OUR COLD-PRESSED <br/> <span className ="text-accent">BOTANICAL SODAS</span>
+       className ="text-2xl text-center font-sans font-extrabold md:text-4xl">
+       EXPLORE OUR COLD-PRESSED{""}
+       <span className ="text-accent block">BOTANICAL SODAS</span>
     </h1>
-    <div className ="w-full max-w-6xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 px-10 mx-auto">
+    <div className ="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 px-10 mx-auto">
       {flavors.map((flavor,index) => {
         const Icon = flavor.icon;
         return(

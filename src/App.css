@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Doto:wght@100..900&display=swap');
 @import "tailwindcss";
 
 @layer base{
@@ -16,9 +17,9 @@
   --color-muted-border:#2E3036;
   --color-brand-amber: #F59E0B;
   --font-sans:"Syne", sans-serif;
+  --font-dot:"Doto", sans-serif;
   --font-text:"Montserrat", sans-serif;
   --color-title: #f5e6c8;
   --color-muted:#e2e2e9;
   --color-btn: #282a2f;
-  --ease-custom: cubic-bezier(0.2, 0, 0, 1);
-}
+  --ease-custom: cubic-bezier(0.2, 0, 0, 1);}
