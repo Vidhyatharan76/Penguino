@@ -84,15 +84,15 @@ export default function About() {
         ))}
       </motion.div>
 
-      <div className="relative w-max overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)] -rotate-5 mt-15 bg-surface-container-low py-3 border-y border-muted-border">
+      <div className="relative w-full overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)] -rotate-5 mt-15 bg-surface-container-low py-3 border-y border-muted-border">
         <motion.div
           animate={{ x: ["0%", "-50%"] }}
           transition={{
-            duration: 10,
+            duration: 20,
             ease: "linear",
             repeat: Infinity,
           }}
-          className="w-full flex gap-5"
+          className="w-max flex gap-5"
         >
           {features.map((feat) => (
             <div className="flex gap-10 items-center shrink-0" key={feat.id}>
