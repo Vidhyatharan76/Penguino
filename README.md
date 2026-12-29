@@ -1,16 +1,86 @@
-# React + Vite
+# Penguino
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Cold-pressed. Never cooked. Unapologetically crisp.**
 
-Currently, two official plugins are available:
+Penguino is a single-page marketing website for a small-batch botanical soda brand. It presents three cold-pressed sodas, the brand's pressing and carbonation story, and an About section.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Live site:** https://penguino-nu.vercel.app/
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Hero section:** "Crafted in the cold," with two calls to action ("Explore flavors" and "Read our story") and a product can image.
+- **Flavors section:** three cards with animated entry:
+  - Blood Orange & Rosemary: crisp citrus with herbal warmth
+  - Ginger & Hibiscus: tart floral bite with slow heat
+  - Yuzu & Mint: bright botanical lift and clean finish
+- **About section:** the brand story ("Cold-pressed. Never cooked.") and three key figures: 2°C pressing temperature, 4.2 bar carbonation, 0% added syrups.
+- **Footer:** site links, copyright, and credits.
+- **Responsive navbar:** collapsible menu with Home, Flavors, About and Contact links.
+- **Animations:** scroll and entry animations powered by Motion.
 
-## Expanding the Oxlint configuration
+## Tech stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+| Area | Tools |
+|---|---|
+| UI | React 19, React DOM |
+| Build | Vite 8, `@vitejs/plugin-react` |
+| Styling | Tailwind CSS 4 (`@tailwindcss/vite`), custom CSS |
+| Animation | Motion (`motion/react`) |
+| Icons | Lucide React, Font Awesome |
+| Fonts | Google Fonts: Syne, Montserrat, Doto |
+| Linting | Oxlint (React rules) |
+| Hosting | Vercel |
+
+## Project structure
+
+```
+Penguino/
+├── index.html              # Vite entry HTML
+├── vite.config.js          # React + Tailwind plugins
+├── package.json
+├── public/                 # favicon.svg, icons.svg
+└── src/
+    ├── main.jsx            # React root (StrictMode)
+    ├── App.jsx             # Page layout: Navbar, Home, Flavors, About, Footer
+    ├── index.css           # Global styles
+    ├── App.css             # Font imports and app styles
+    ├── assets/can.png      # Product image
+    └── components/
+        ├── Navbar/navbar.jsx
+        ├── Home/home.jsx
+        ├── Flavors/flavors.jsx
+        ├── About/about.jsx
+        └── Footer/footer.jsx
+```
+
+## Getting started
+
+Requirements: Node.js and npm.
+
+```bash
+git clone https://github.com/Vidhyatharan76/Penguino.git
+cd Penguino
+npm install
+npm run dev        # start the dev server
+```
+
+## Scripts
+
+| Command | What it does |
+|---|---|
+| `npm run dev` | Start the Vite dev server |
+| `npm run build` | Build for production into `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run Oxlint |
+
+## Deployment
+
+The site is deployed on Vercel from this repository. Build with `npm run build` and serve the `dist/` output.
+
+## Credits
+
+Made by Vidhyatharan.
+
+## License
+
+Licensed under the Apache License 2.0. See [LICENSE](LICENSE).
