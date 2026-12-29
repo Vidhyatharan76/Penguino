@@ -42,3 +42,61 @@ Penguino is a single-page marketing website for a small-batch botanical soda bra
 | Hosting | Vercel |
 
 ## Project structure
+```
+Penguino/
+├── index.html              # Vite entry HTML
+├── vite.config.js          # React + Tailwind plugins
+├── package.json
+├── public/                 # favicon.svg, icons.svg
+└── src/
+    ├── main.jsx            # React root (StrictMode)
+    ├── App.jsx             # Page layout: Navbar, Home, Flavors, About, Footer
+    ├── index.css           # Global styles
+    ├── App.css             # Font imports and app styles
+    ├── assets/can.png      # Product image
+    └── components/
+        ├── Navbar/navbar.jsx
+        ├── Home/home.jsx
+        ├── Flavors/flavors.jsx
+        ├── About/about.jsx
+        └── Footer/footer.jsx
+```
+
+## Getting started
+
+Requirements: Node.js and npm.
+
+```bash
+git clone https://github.com/Vidhyatharan76/Penguino.git
+cd Penguino
+npm install
+npm run dev        # start the dev server
+```
+
+## Scripts
+
+| Command | What it does |
+|---|---|
+| `npm run dev` | Start the Vite dev server |
+| `npm run build` | Build for production into `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run Oxlint |
+
+## Deployment
+
+The site is deployed on Vercel from this repository. Build with `npm run build` and serve the `dist/` output.
+
+## Known issues
+
+- **Footer "Contact" link is broken.** The footer links to `#contact`, but no element on the page has that ID. The navbar's Contact link goes to `#footer`, which works. Fix it by pointing the footer link to `#footer` or adding a contact section with `id="contact"`.
+- **Console 404 on page load.** `index.html` has no favicon link, so browsers request `/favicon.ico`, which does not exist. Add `<link rel="icon" href="/favicon.svg" />` to `index.html` to fix it.
+- **Copyright year reads 2027** in the footer. Confirm that's intended.
+- **Contact details are missing.** The Contact link has no real contact section yet.
+
+## Credits
+
+Made by Vidhyatharan.
+
+## License
+
+Licensed under the Apache License 2.0. See [LICENSE](LICENSE).
