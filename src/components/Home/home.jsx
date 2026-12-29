@@ -30,21 +30,23 @@ export default function Home() {
             transition={{ duration: 0.5, delay: 0.3 }}
             className="flex gap-3 justify-center"
           >
-            <motion.button
+             <motion.a
+              href="#flavors"
               whileHover={{ scale: 1.04 }}
               whileTap={{ scale: 0.96 }}
               className="transition cursor-pointer text-black bg-accent px-6 py-3 rounded-full"
             >
               Explore flavors
-            </motion.button>
+            </motion.a>
 
-            <motion.button
+            <motion.a
+              href="#about"
               whileHover={{ scale: 1.04 }}
               whileTap={{ scale: 0.96 }}
               className="transition cursor-pointer bg-btn/80 px-6 py-3 rounded-full border border-muted-border"
             >
               Read our story
-            </motion.button>
+            </motion.a>
           </motion.div>
 
           <motion.img
