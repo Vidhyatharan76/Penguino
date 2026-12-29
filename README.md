@@ -86,13 +86,6 @@ npm run dev        # start the dev server
 
 The site is deployed on Vercel from this repository. Build with `npm run build` and serve the `dist/` output.
 
-## Known issues
-
-- **Footer "Contact" link is broken.** The footer links to `#contact`, but no element on the page has that ID. The navbar's Contact link goes to `#footer`, which works. Fix it by pointing the footer link to `#footer` or adding a contact section with `id="contact"`.
-- **Console 404 on page load.** `index.html` has no favicon link, so browsers request `/favicon.ico`, which does not exist. Add `<link rel="icon" href="/favicon.svg" />` to `index.html` to fix it.
-- **Copyright year reads 2027** in the footer. Confirm that's intended.
-- **Contact details are missing.** The Contact link has no real contact section yet.
-
 ## Credits
 
 Made by Vidhyatharan.
