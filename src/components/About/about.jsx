@@ -84,7 +84,7 @@ export default function About() {
         ))}
       </motion.div>
 
-      <div className="relative w-full overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)] -rotate-5 mt-15 bg-surface-container-low py-3 border-y border-muted-border">
+      <div className="relative w-max overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)] -rotate-5 mt-15 bg-surface-container-low py-3 border-y border-muted-border">
         <motion.div
           animate={{ x: ["0%", "-50%"] }}
           transition={{
