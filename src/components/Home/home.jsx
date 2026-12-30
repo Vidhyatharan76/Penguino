@@ -34,7 +34,7 @@ export default function Home() {
               href="#flavors"
               whileHover={{ scale: 1.04 }}
               whileTap={{ scale: 0.96 }}
-              className="transition cursor-pointer text-black bg-accent px-6 py-3 rounded-full"
+              className="transition cursor-pointer text-black bg-accent px-6 py-3 rounded-full text-center"
             >
               Explore flavors
             </motion.a>
@@ -43,7 +43,7 @@ export default function Home() {
               href="#about"
               whileHover={{ scale: 1.04 }}
               whileTap={{ scale: 0.96 }}
-              className="transition cursor-pointer bg-btn/80 px-6 py-3 rounded-full border border-muted-border"
+              className="transition cursor-pointer bg-btn/80 px-6 py-3 rounded-full border border-muted-border text-center"
             >
               Read our story
             </motion.a>
